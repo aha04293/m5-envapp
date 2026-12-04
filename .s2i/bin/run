@@ -1,0 +1,5 @@
+#!/bin/bash
+# ローカル開発用の設定
+export APP_HOST=127.0.0.1
+echo "---> custom run: APP_HOST=${APP_HOST}"
+exec /usr/libexec/s2i/run

@@ -1,0 +1,4 @@
+#!/bin/bash
+echo "---> custom assemble: start"
+/usr/libexec/s2i/assemble || exit 1
+echo "---> custom assemble: done"
